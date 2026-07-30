@@ -1,25 +1,60 @@
-### 3. 模组提交指南 (`Mod-Submission-Guide`)
+## 文件结构详解
 
-# 📤 模组提交指南
+### `.shom` / `.shem`（商品文件）
 
-## 提交流程
+```json
+{
+  "userItems": [
+    {
+      "id": "唯一标识符",
+      "name": "显示名称",
+      "price": 1,
+      "icon": "FontAwesome 图标类名",
+      "effect": "效果类型",
+      "desc": "商品描述",
+      "dependencies": ["依赖的物品ID"]
+    }
+  ],
+  "backpack": {},
+  "version": "1.0"
+}
+```
+效果类型说明
+```html
+<html>
+<body>
+<!--StartFragment-->
+效果 | 说明 | 示例
+-- | -- | --
+rest | 增加休息时间 | 休息5分钟
+focus | 增加专注时间 | 专注+10分钟
+tomato | 奖励番茄币 | 获得2个番茄币
+exp | 奖励经验值 | 获得25经验
+lootbox | 开箱随机奖励 | 获得随机奖励
 
-1. 准备你的模组文件（`.shom` / `.zid` / `.taem`）
-2. 将文件托管在可访问的 URL（推荐使用 GitHub Release 或本仓库的 `mods/` 文件夹）
-3. 点击 **[New Issue](https://github.com/FI0m9ySans/fi0m9ysans.github.io/issues/new/choose)**，选择模组提交模板
-4. 填写模组信息并提交
-5. 等待审核
-
-## 审核标准
-
-- ✅ 文件格式正确
-- ✅ 不包含恶意代码
-- ✅ 描述清晰
-- ✅ 功能可用
-
-## 推荐的文件托管方式
-
-1. Fork 本仓库
-2. 将模组文件放入 `mods/` 文件夹
-3. 提交 Pull Request
-4. 审核通过后自动上线
+<!--EndFragment-->
+</body>
+</html>
+```
+图标获取
+访问 [FontAwesome 官网](https://fontawesome.com/icons)，搜索你想要的图标，复制类名（例如 fa-gamepad）。
+---
+:open_file_folder: 完整模组示例
+```json
+{
+  "userItems": [
+    {
+      "id": "u_energy_drink",
+      "name": "能量饮料",
+      "price": 3,
+      "icon": "fa-bolt",
+      "effect": "focus",
+      "desc": "专注时间+10分钟，助你冲刺！",
+      "dependencies": []
+    }
+  ],
+  "backpack": {},
+  "tasks": [],
+  "customTabs": [],
+  "version": "1.0"
+}
