@@ -1,28 +1,29 @@
-# ❓ 常见问题
+# ❓ FAQ
 
-## Q: 如何获取物品 ID？
+## Q: How to get the item ID?
 
-A: 导入模组后，在商店中点击"编辑"按钮可查看物品 ID。
-
----
-
-## Q: 为什么我的模组导入后没有显示？
-
-A: 请检查：
-- JSON 格式是否正确（使用 JSON 验证工具）
-- 文件扩展名是否正确（`.shom` / `.zid` / `.taem`）
-- 是否包含了必需的字段（`id`、`name`、`price` 等）
+A: After importing a mod, you can view the item ID by clicking the "Edit" button in the shop.
 
 ---
 
-## Q: 如何让模组依赖另一个模组？
+## Q: Why is my mod not showing up after import?
 
-A: 在 `dependencies` 数组中填写依赖物品的 ID：
+A: Please check:
+- Whether the JSON format is correct (use a JSON validator)
+- Whether the file extension is correct (`.shom` / `.zid` / `.taem`)
+- Whether the required fields are included (`id`, `name`, `price`, etc.)
+
+---
+
+## Q: How to make a mod depend on another mod?
+
+A: Fill in the IDs of the dependent items in the `dependencies` array:
 ```json
 "dependencies": ["u_battery", "u_charger"]
 ```
-Q: 自定义标签页里的脚本为什么没运行？
-A: 因安全限制，通过 innerHTML 插入的 <script> 标签不会自动执行。你需要修改应用代码，在 renderCustomTabs 函数中手动执行脚本。或者使用内联事件（如 onclick）。
 ---
-Q: 如何更新已安装的模组？
-A: 目前需要手动卸载旧版本，然后安装新版本。模组管理面板的"卸载"功能可以清除旧数据。
+## Q: Why aren't the scripts in the custom tabs running?
+- A: Due to security restrictions, `<script>` tags inserted via `innerHTML` will not execute automatically. You need to modify the application code to manually execute the scripts in the `renderCustomTabs` function. Alternatively, you can use inline events (such as `onclick`).
+---
+## Q: How to update an installed mod?
+- A: Currently, you need to manually uninstall the old version and then install the new one. The "Uninstall" feature in the Mod Management Panel can clear the old data.
