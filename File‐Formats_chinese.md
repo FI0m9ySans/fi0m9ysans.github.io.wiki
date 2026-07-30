@@ -19,7 +19,7 @@
   "version": "1.0"
 }
 ```
-效果类型说明
+### 效果类型说明
 ```html
 <html>
 <body>
@@ -37,10 +37,10 @@ lootbox | 开箱随机奖励 | 获得随机奖励
 </html>
 ```
 ---
-图标获取
+### 图标获取
 - 访问 [FontAwesome 官网](https://fontawesome.com/icons)，搜索你想要的图标，复制类名（例如 fa-gamepad）。
 ---
-:open_file_folder: 完整模组示例
+### :open_file_folder: 完整模组示例
 ```json
 {
   "userItems": [
