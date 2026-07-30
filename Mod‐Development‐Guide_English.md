@@ -1,23 +1,23 @@
-# :outbox_tray: 模组提交指南
+# :outbox_tray: Mod Submission Guide
 
-## 提交流程
+## Submission Process
 
-1. 准备你的模组文件（`.shom` / `.zid` / `.taem`）
-2. 将文件托管在可访问的 URL（推荐使用 GitHub Release 或本仓库的 `mods/` 文件夹）
-3. 点击 **[New Issue](https://github.com/FI0m9ySans/fi0m9ysans.github.io/issues/new/choose)**，选择模组提交模板
-4. 填写模组信息并提交
-5. 等待审核
+1. Prepare your mod file (`.shom` / `.zid` / `.taem`)
+2. Host the file at an accessible URL (GitHub Releases or the `mods/` folder of this repository are recommended)
+3. Click **[New Issue](https://github.com/FI0m9ySans/fi0m9ysans.github.io/issues/new/choose)** and select the mod submission template
+4. Fill in the mod information and submit
+5. Wait for review
 
-## 审核标准
+## Review Criteria
 
-- :white_check_mark: 文件格式正确
-- :white_check_mark: 不包含恶意代码
-- :white_check_mark: 描述清晰
-- :white_check_mark: 功能可用
+- :white_check_mark: Correct file format
+- :white_check_mark: No malicious code
+- :white_check_mark: Clear description
+- :white_check_mark: Functional and working
 
-## 推荐的文件托管方式
+## Recommended File Hosting Methods
 
-1. Fork 本仓库
-2. 将模组文件放入 `mods/` 文件夹
-3. 提交 Pull Request
-4. 审核通过后自动上线
+1. Fork this repository
+2. Place the mod file in the `mods/` folder
+3. Submit a Pull Request
+4. Automatically goes live after approval
