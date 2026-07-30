@@ -30,11 +30,11 @@ A mod is a JSON file that can add the following to Tomato Timer:
   "userItems": [
     {
       "id": "my_first_item",
-      "name": "我的第一个道具",
+      "name": "My first prop",
       "price": 10,
       "icon": "fas fa-star",
       "effect": "focus",
-      "desc": "这是一个示例道具",
+      "desc": "This is a sample prop",
       "dependencies": []
     }
   ],
