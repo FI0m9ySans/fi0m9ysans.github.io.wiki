@@ -1,55 +1,56 @@
-## 文件结构详解
+## Detailed File Structure
 
-### `.shom` / `.shem`（商品文件）
+### `.shom` / `.shem` (Item Files)
 
 ```json
 {
   "userItems": [
     {
-      "id": "唯一标识符",
-      "name": "显示名称",
+      "id": "Unique identifier",
+      "name": "Display name",
       "price": 1,
-      "icon": "FontAwesome 图标类名",
-      "effect": "效果类型",
-      "desc": "商品描述",
-      "dependencies": ["依赖的物品ID"]
+      "icon": "FontAwesome icon class name",
+      "effect": "Effect type",
+      "desc": "Item description",
+      "dependencies": ["Dependent item ID"]
     }
   ],
   "backpack": {},
   "version": "1.0"
 }
 ```
-效果类型说明
+### Effect Type Description
 ```html
 <html>
 <body>
 <!--StartFragment-->
-效果 | 说明 | 示例
+Effect | Description | Example
 -- | -- | --
-rest | 增加休息时间 | 休息5分钟
-focus | 增加专注时间 | 专注+10分钟
-tomato | 奖励番茄币 | 获得2个番茄币
-exp | 奖励经验值 | 获得25经验
-lootbox | 开箱随机奖励 | 获得随机奖励
+rest | Increases rest time | Rest +5 minutes
+focus | Increases focus time | Focus +10 minutes
+tomato | Rewards Tomato Coins | Get 2 Tomato Coins
+exp | Rewards EXP | Get 25 EXP
+lootbox | Random lootbox reward | Get a random reward
 
 <!--EndFragment-->
 </body>
 </html>
 ```
-图标获取
-访问 [FontAwesome 官网](https://fontawesome.com/icons)，搜索你想要的图标，复制类名（例如 fa-gamepad）。
 ---
-:open_file_folder: 完整模组示例
+### Getting Icons
+- Visit the [FontAwesome official website](https://fontawesome.com/icons), search for the icon you want, and copy its class name (e.g., `fa-gamepad`).
+---
+### :open_file_folder:Complete Mod Example
 ```json
 {
   "userItems": [
     {
       "id": "u_energy_drink",
-      "name": "能量饮料",
+      "name": "Energy Drink",
       "price": 3,
       "icon": "fa-bolt",
       "effect": "focus",
-      "desc": "专注时间+10分钟，助你冲刺！",
+      "desc": "Focus time +10 minutes, helps you power through!",
       "dependencies": []
     }
   ],
@@ -58,3 +59,4 @@ lootbox | 开箱随机奖励 | 获得随机奖励
   "customTabs": [],
   "version": "1.0"
 }
+```
