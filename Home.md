@@ -1,1 +1,1 @@
-Welcome to the fi0m9ysans.github.io wiki!
+[中文](./Home) | [English](./Home-en)
