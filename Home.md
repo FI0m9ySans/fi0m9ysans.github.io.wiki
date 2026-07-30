@@ -43,6 +43,7 @@ A mod is a JSON file that can add the following to Tomato Timer:
   "customTabs": [],
   "version": "1.0"
 }
+
 ---
 # 🍅 番茄闹钟 · 模组开发文档
 
