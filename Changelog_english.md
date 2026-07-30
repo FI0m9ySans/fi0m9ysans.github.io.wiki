@@ -1,31 +1,31 @@
-# 📋 更新日志
+# 📋 Changelog
 
 ## v3.7 — 2026-07-31
 
-### ✨ 新增
-- 模组管理面板（支持卸载模组）
-- 自定义标签页脚本执行修复
-- 中英双语全面支持
-- 模组市场加载状态优化
+### ✨ Added
+- Mod Management Panel (supports mod uninstallation)
+- Custom tab script execution fix
+- Full bilingual support (Chinese & English)
+- Optimized loading state for the Mod Market
 
-### 🐛 修复
-- 自定义标签页笔记无法保存的问题
-- 模组市场无法加载的问题
+### 🐛 Fixed
+- Custom tab notes failing to save
+- Mod Market failing to load
 
 ---
 
 ## v3.6 — 2026-07-30
 
-### ✨ 新增
-- 🌐 模组市场
-- 📦 多格式支持（.shom / .zid / .taem / .saop）
-- 旧格式兼容（.shem / .zod）
+### ✨ Added
+- 🌐 Mod Market
+- 📦 Multi-format support (.shom / .zid / .taem / .saop)
+- Legacy format compatibility (.shem / .zod)
 
 ---
 
 ## v3.5 — 2026-07-29
 
-### ✨ 新增
-- 自定义标签页系统
-- 存档系统（.saop）
-- 任务系统
+### ✨ Added
+- Custom Tab System
+- Save System (.saop)
+- Quest System
