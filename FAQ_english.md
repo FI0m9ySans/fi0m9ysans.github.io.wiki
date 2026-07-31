@@ -22,8 +22,5 @@ A: Fill in the IDs of the dependent items in the `dependencies` array:
 "dependencies": ["u_battery", "u_charger"]
 ```
 ---
-## Q: Why aren't the scripts in the custom tabs running?
-- A: Due to security restrictions, `<script>` tags inserted via `innerHTML` will not execute automatically. You need to modify the application code to manually execute the scripts in the `renderCustomTabs` function. Alternatively, you can use inline events (such as `onclick`).
----
 ## Q: How to update an installed mod?
 - A: Currently, you need to manually uninstall the old version and then install the new one. The "Uninstall" feature in the Mod Management Panel can clear the old data.
