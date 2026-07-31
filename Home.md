@@ -11,6 +11,8 @@ Page 4: [English FAQ](./FAQ_english)
 ---
 Page 5: [English Changelog](./Changelog_english)
 ---
+Page 6: [English Creative Tomod File Tutorial](./📦-Creating-a-%60.tomod%60-Mod-from-Scratch)
+---
 [中文]
 ---
 ---
@@ -23,4 +25,6 @@ Page 5: [English Changelog](./Changelog_english)
 第四页：[常见问题](./FAQ_chinese)
 ---
 第五页：[更新日志](./Changelog_chinese)
+---
+第六页：[Tomod文件制作教程](./📦-从零制作-.tomod-模组)
 ---
