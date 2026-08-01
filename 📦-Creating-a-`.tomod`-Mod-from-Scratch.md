@@ -284,7 +284,7 @@ You can download a complete example mod from here as a reference:
 
 | File | Description |
 |------|------|
-| `example.tomod` | An example mod containing 3 items + 1 custom tab |
+| [example.tomod](https://github.com/FI0m9ySans/fi0m9ysans.github.io/blob/main/example_mods/example_en.tomod) | An example mod containing 3 items + 1 custom tab |
 
 ---
 
