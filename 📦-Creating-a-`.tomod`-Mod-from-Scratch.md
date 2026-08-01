@@ -156,7 +156,65 @@ Compress `mod.json` and the `pages/` folder together into a ZIP file, rename it 
 
 ---
 
-## 🧩 Step 4: Add Multiple Items
+## 🧩 Step 4: Load External Scripts (New in v4.2)
+
+> Starting from Pomodoro Clock v4.2, mods can load external JavaScript files using the `scripts` field in `mod.json`.
+
+### 4.1 Add `scripts` to `mod.json`
+
+```json
+{
+  "name": "My Mod",
+  "version": "1.0",
+  "scripts": ["lib/utils.js", "https://cdn.example.com/api.js"],
+  "userItems": [...]
+}
+```
+
+- **Relative paths** (e.g., `lib/utils.js`) are loaded from the `.tomod` archive.
+- **Absolute URLs** (e.g., `https://...`) are loaded from the web via `<script>` tags.
+
+### 4.2 File Structure
+
+```
+my_mod.tomod
+├── mod.json
+├── lib/
+│   └── utils.js        ← Loaded as script
+├── pages/
+│   └── about.html
+└── api.js              ← Also can be loaded
+```
+
+### 4.3 Example `utils.js`
+
+```javascript
+console.log('✅ My mod utilities loaded!');
+
+// Expose a global API
+window.MyMod = {
+    version: '1.0',
+    sayHello: function() { alert('Hello from MyMod!'); }
+};
+```
+
+### 4.4 Script Execution Order
+
+Scripts are loaded in the order they appear in the `scripts` array. If you need to wait for all scripts, you can listen to the `modScriptsLoaded` event:
+
+```javascript
+window.addEventListener('modScriptsLoaded', function(e) {
+    console.log('Mod scripts loaded:', e.detail.modName);
+});
+```
+
+### 4.5 Use Cases
+
+- **API Mods**: Provide public functions for other mods (like `neotomator` does).
+- **Logic Mods**: Modify core behavior (e.g., add extra rewards).
+- **UI Enhancements**: Add custom interactions.
+
+## 🧩 Step 5: Add Multiple Items
 
 You just need to add multiple objects to the `userItems` array:
 
@@ -194,7 +252,7 @@ You just need to add multiple objects to the `userItems` array:
 
 ---
 
-## 💡 Step 5: FAQ
+## 💡 Step 6: FAQ
 
 ### Q: Why can't I see the items in the store after importing?
 A: Check if the JSON format of `mod.json` is correct (you can use [JSONLint](https://jsonlint.com) to verify), and ensure that each item in the `userItems` array has required fields like `id`, `name`, `price`, etc.
